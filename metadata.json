@@ -1,0 +1,5 @@
+{
+  "name": "Analise de envio de NF por Chamado",
+  "description": "Sistema executivo para análise de envio de Notas Fiscais por chamado, com extração de dados, histórico de duplicatas e exportação para Excel/TypeScript.",
+  "requestFramePermissions": []
+}
